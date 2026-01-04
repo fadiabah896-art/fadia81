@@ -1,0 +1,70 @@
+
+Vous avez envoyé
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+img, video{
+    max-width: 100%;
+    height: auto;
+}
+
+/* -------- HEADER VIDEO -------- */
+.header video{
+    min-height: 300px;
+    width: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* -------- BACKGROUND IMAGE -------- */
+.bg img{
+    min-height: 200px;
+    width: 100%;
+    object-fit: cover;
+    display: block;
+  
+}
+
+/* -------- FINAL SECTION -------- */
+.fin{
+    min-height: 600px;
+    width: 100%;              /* ❗ corrigé (au lieu de 1284px) */
+    background-color: rgb(120, 16, 36);
+    position: relative;
+    padding: 40px 20px;
+    margin: 0;                /* ❗ évite les débordements mobile */
+}
+
+/* -------- VIDEO -------- */
+.vid1{
+    position: relative;
+    margin-top: 50px;
+    margin-left: 50px;
+    max-width: 100%;
+}
+
+/* ============ MOBILE ============ */
+@media (max-width: 768px){
+
+    .header video{
+        min-height: 200px;
+    }
+
+    .bg img{
+        min-height: 150px;
+    }
+
+    .fin{
+        min-height: auto;
+        padding: 30px 15px;
+    }
+
+    .vid1{
+        margin: 20px auto;
+        display: block;
+    }
+}
+
